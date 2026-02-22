@@ -1,0 +1,6 @@
+# Local NuGet feed - populated by build-publish.sh, never committed
+.nuget-local-feed/
+
+# dotnet build outputs inside package folders
+**/bin/
+**/obj/
