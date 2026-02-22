@@ -28,9 +28,9 @@ public sealed class AuditLogPipelineBehaviour<TRequest, TResponse>(
 
         var claimsPrincipalUserId = claimsPrincipal?.GetUserId();
 
-        if (claimsPrincipalUserId != Guid.Empty)
+        if (claimsPrincipalUserId != Guid.Empty && claimsPrincipalUserId != null)
         {
-            userId = claimsPrincipalUserId;
+            userId = (Guid)claimsPrincipalUserId;
         }
 
         var response = await next().ConfigureAwait(false);
