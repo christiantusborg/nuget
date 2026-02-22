@@ -2,7 +2,7 @@ using QuVian.SharedLibrary.Repositories.Interfaces;
 
 namespace QuVian.SharedLibrary.Dispatchers.Pipelines.AuditLogs.Models;
 
-public class AuditLog  : IEntity
+public sealed class AuditLog : IEntity
 {
     public required Guid AuditLogId { get; init; }
     public required string Command { get; init; }

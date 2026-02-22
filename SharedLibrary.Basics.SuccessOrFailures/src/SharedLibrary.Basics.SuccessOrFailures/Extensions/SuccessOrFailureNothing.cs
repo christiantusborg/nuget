@@ -8,4 +8,4 @@
 /// This class serves as a marker for scenarios where no specific data
 /// is returned or associated with a success or failure outcome.
 /// </remarks>
-public class SuccessOrFailureNothing;
+public sealed class SuccessOrFailureNothing;

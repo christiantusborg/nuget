@@ -1,5 +1,4 @@
-﻿using System.Diagnostics;
-using System.Text.Json;
+﻿using System.Text.Json;
 using System.Text.Json.Serialization;
 
 namespace QuVian.SharedLibrary.Dispatchers.Pipelines.OutboxingCommandResults;
@@ -38,8 +37,8 @@ public class MessageQueueExcludePropertiesConverter : JsonConverter<object>
     public override void Write(Utf8JsonWriter writer, object value, JsonSerializerOptions options)
     {
         writer.WriteStartObject();
-    
-        Debug.Assert(value != null, message: nameof(value) + " != null");
+
+        if (value is null) { writer.WriteEndObject(); return; }
 
         foreach (var prop in value.GetType().GetProperties())
         {

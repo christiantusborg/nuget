@@ -62,7 +62,7 @@ public static class DispatcherServiceCollectionExtensions
             }
         }
 
-        services.AddSingleton<Dispatcher>();
+        services.AddSingleton<IDispatcher, Dispatcher>();
         Console.ForegroundColor = ConsoleColor.Cyan;
         Console.WriteLine("[Dispatcher] Dispatcher registered successfully.\n");
         Console.ResetColor();

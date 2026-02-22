@@ -52,22 +52,22 @@ public static class AsymmetricStringCryptographyExtensions
         }
         catch (CryptographicException ce)
         {
-            Console.WriteLine($"Decryption error: Cryptographic operation failed - {ce.Message}");
+            Console.WriteLine($"Encryption error: Cryptographic operation failed - {ce.Message}");
             return false;
         }
         catch (FormatException fe)
         {
-            Console.WriteLine($"Decryption error: Input format is incorrect - {fe.Message}");
+            Console.WriteLine($"Encryption error: Input format is incorrect - {fe.Message}");
             return false;
         }
         catch (ArgumentException ae)
         {
-            Console.WriteLine($"Decryption error: Invalid argument - {ae.Message}");
+            Console.WriteLine($"Encryption error: Invalid argument - {ae.Message}");
             return false;
         }
         catch (Exception ex)
         {
-            Console.WriteLine($"Decryption error: General exception - {ex.Message}");
+            Console.WriteLine($"Encryption error: General exception - {ex.Message}");
             return false;
         }
     }

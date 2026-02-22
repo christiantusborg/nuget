@@ -154,7 +154,7 @@ public class DefaultGetSpecification<TEntity> : Specification<TEntity> where TEn
         {
             filters.Add(new Filter
             {
-                Operation = Operation.NotEqual, PropertyName = "DeletedAt", Value = null
+                Operation = Operation.Equals, PropertyName = "DeletedAt", Value = null
             });
         }
 

@@ -33,12 +33,12 @@ public static class AesEncryptionHelper
             var iv = deriveBytes.GetBytes(16); // AES block size is 128 bits (16 bytes)
 
             plainStream.Seek(0, SeekOrigin.Begin);
-            var aesAlg = Aes.Create();
+            using var aesAlg = Aes.Create();
             aesAlg.Key = key;
             aesAlg.IV = iv;
 
             encryptedStream = new MemoryStream();
-            var cryptoStream = new CryptoStream(encryptedStream, aesAlg.CreateEncryptor(), CryptoStreamMode.Write,
+            using var cryptoStream = new CryptoStream(encryptedStream, aesAlg.CreateEncryptor(), CryptoStreamMode.Write,
                 leaveOpen: true);
             plainStream.CopyTo(cryptoStream);
             cryptoStream.FlushFinalBlock();
@@ -108,12 +108,12 @@ public static class AesEncryptionHelper
             var iv = deriveBytes.GetBytes(16); // AES block size is 128 bits (16 bytes)
 
             encryptedStream!.Seek(0, SeekOrigin.Begin);
-            var aesAlg = Aes.Create();
+            using var aesAlg = Aes.Create();
             aesAlg.Key = key;
             aesAlg.IV = iv;
 
             decryptedStream = new MemoryStream();
-            var cryptoStream = new CryptoStream(encryptedStream, aesAlg.CreateDecryptor(), CryptoStreamMode.Read,
+            using var cryptoStream = new CryptoStream(encryptedStream, aesAlg.CreateDecryptor(), CryptoStreamMode.Read,
                 leaveOpen: true);
             cryptoStream.CopyTo(decryptedStream);
             decryptedStream.Seek(0, SeekOrigin.Begin);

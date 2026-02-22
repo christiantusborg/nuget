@@ -12,7 +12,7 @@ public class ValidationFailure : IValidationFailure
     /// <summary>
     /// Gets or sets the name of the property that caused the validation failure.
     /// </summary>
-    public required string propertyName { get; set; }
+    public required string PropertyName { get; set; }
 
     /// <summary>
     /// Represents the error message associated with a validation failure.
@@ -20,7 +20,7 @@ public class ValidationFailure : IValidationFailure
     /// <remarks>
     /// This property contains a descriptive message explaining the reason for the validation failure.
     /// </remarks>
-    public required string errorMessage { get; set; }
+    public required string ErrorMessage { get; set; }
 
     /// <summary>
     /// Gets or sets the value that was attempted to be assigned to the property.
@@ -30,20 +30,20 @@ public class ValidationFailure : IValidationFailure
     /// It is useful for debugging and providing feedback regarding what input caused
     /// the validation failure.
     /// </remarks>
-    public required object attemptedValue { get; set; }
+    public required object AttemptedValue { get; set; }
 
     /// <summary>
     /// Gets or sets a custom state object that provides additional contextual information
     /// relevant to the validation error. This property can be used to store any
     /// user-defined details or metadata associated with the validation failure.
     /// </summary>
-    public required object customState { get; set; }
+    public required object CustomState { get; set; }
 
     /// <summary>
     /// Represents the severity level of the validation failure.
     /// This value indicates the significance or impact of the failure.
     /// </summary>
-    public required int severity { get; set; }
+    public required int Severity { get; set; }
 
     /// <summary>
     /// Gets or sets the error code associated with the validation failure.
@@ -53,12 +53,12 @@ public class ValidationFailure : IValidationFailure
     /// the validation failure. This property is useful for categorizing and handling
     /// specific validation errors programmatically.
     /// </remarks>
-    public required string errorCode { get; set; }
+    public required string ErrorCode { get; set; }
 
     /// <summary>
     /// Gets or sets the placeholder values used in the formatted validation message.
     /// This property provides access to structured data related to the placeholders
     /// embedded in validation messages, allowing improved formatting and dynamic replacement.
     /// </summary>
-    public required IFormattedmessageplaceholdervalues FormattedMessagePlaceholderValues { get; set; }
+    public required IFormattedMessagePlaceholderValues FormattedMessagePlaceholderValues { get; set; }
 }

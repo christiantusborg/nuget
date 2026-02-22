@@ -41,7 +41,7 @@ public class PasswordGenerator : IPasswordGenerator
     {
 
         if (length < options.MinimumLength)
-            throw new ArgumentOutOfRangeException("Password_length_must_be_at_least_" + options.MinimumLength + "_characters");
+            throw new ArgumentOutOfRangeException(nameof(length), length, "Password length must be at least " + options.MinimumLength + " characters");
 
         string password;
         do {
@@ -64,16 +64,17 @@ public class PasswordGenerator : IPasswordGenerator
         if (options.IncludeDigitsSimilar) availableCharacters.AddRange(DigitsSimilar);
         if (options.IncludeSymbols) availableCharacters.AddRange(Symbols);
 
+        var characterArray = availableCharacters.ToArray();
         while (password.Length < length)
         {
-            char nextChar = GetRandomCharacter(availableCharacters.ToArray());
+            char nextChar = GetRandomCharacter(characterArray);
             password.Append(nextChar);
         }
 
         return password.ToString();
     }
 
-    public bool EnsureMinimumPresence(string password, PasswordOptions options)
+    private bool EnsureMinimumPresence(string password, PasswordOptions options)
     {
         // Ensure at least one of each selected character type
 
@@ -92,7 +93,7 @@ public class PasswordGenerator : IPasswordGenerator
         return true;
     }
 
-    public char GetRandomCharacter(char[] characters)
+    private char GetRandomCharacter(char[] characters)
     {
         var randomNumber = new byte[1];
         _rng.GetBytes(randomNumber);

@@ -8,7 +8,7 @@
     <PackageId>QuVian.SharedLibrary.Dispatchers.Pipelines.OutboxingCommandResults</PackageId>
     <Authors>QuVian SharedLibrary Team</Authors>
     <Company>QuVian Aps</Company>
-    <Copyright>Â© 2025 QuVian. All rights reserved.</Copyright>
+    <Copyright>© 2025 QuVian. All rights reserved.</Copyright>
     <Description>Provides a secure outboxing pipeline for message queue operations within custom MediatR implementations. Includes encrypted result storage, flexible property filtering, outboxing attributes, and repository interfaces for robust and tamper-resistant message handling.</Description>
     <PackageReleaseNotes>
       - Added OutboxingCommandResult entity for storing encrypted message queue results.

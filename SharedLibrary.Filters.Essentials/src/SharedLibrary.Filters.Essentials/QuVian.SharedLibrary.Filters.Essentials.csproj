@@ -8,7 +8,7 @@
     <PackageId>QuVian.SharedLibrary.Filters.Essentials</PackageId>
     <Authors>QuVian SharedLibrary Team</Authors>
     <Company>QuVian Aps</Company>
-    <Copyright>Â© 2025 QuVian. All rights reserved.</Copyright>
+    <Copyright>© 2025 QuVian. All rights reserved.</Copyright>
     <Description>Provides essential filtering and sorting classes for use in queryable data sources, including support for common filter operations and sorting directions.</Description>
     <PackageReleaseNotes>
       Initial release of QuVian.SharedLibrary.Filters.Essentials.

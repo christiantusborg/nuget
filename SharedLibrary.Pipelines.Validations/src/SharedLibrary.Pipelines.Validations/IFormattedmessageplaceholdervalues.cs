@@ -3,7 +3,7 @@ namespace QuVian.SharedLibrary.Pipelines.Validations;
 /// <summary>
 /// Defines the structure for placeholder values used in formatted messages.
 /// </summary>
-public interface IFormattedmessageplaceholdervalues
+public interface IFormattedMessagePlaceholderValues
 {
     /// <summary>
     /// Gets or sets the value of a placeholder in a formatted message.

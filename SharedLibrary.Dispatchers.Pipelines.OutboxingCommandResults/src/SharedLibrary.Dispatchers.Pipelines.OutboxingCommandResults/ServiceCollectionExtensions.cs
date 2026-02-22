@@ -13,7 +13,7 @@ public static class ServiceCollectionExtensions
     /// </summary>
     /// <param name="services">The services.</param>
     /// <returns>IServiceCollection.</returns>
-    public static IServiceCollection AddPipelineBehavioursOutboxingCommandResults<TAsymmetricOutboxingCommandResultsEncryptionService>(this IServiceCollection services)
+    public static IServiceCollection AddPipelineBehavioursOutboxingCommandResults(this IServiceCollection services)
     {
 
         services.AddTransient(typeof(IPipelineBehavior<,>), typeof(OutboxingCommandResultPipelineBehaviour<,>));

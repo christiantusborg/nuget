@@ -1,4 +1,3 @@
-using System.Diagnostics;
 using System.Globalization;
 using System.Reflection;
 using Microsoft.AspNetCore.Http;
@@ -16,13 +15,6 @@ namespace QuVian.SharedLibrary.Endpoints.Attributes.Deprecations;
 public class DeprecatedEndpointFilter : IEndpointFilter
 {
     /// <summary>
-    ///     Initializes a new instance of the <see cref="DeprecatedEndpointFilter" /> class.
-    /// </summary>
-    public DeprecatedEndpointFilter()
-    {
-    }
-
-    /// <summary>
     ///     Invokes the filter logic asynchronously.
     /// </summary>
     /// <param name="context">The <see cref="EndpointFilterInvocationContext" /> providing context for the filter execution.</param>
@@ -31,7 +23,9 @@ public class DeprecatedEndpointFilter : IEndpointFilter
     /// <exception cref="InvalidOperationException">Thrown when the endpoint is accessed past its end-of-life date.</exception>
     public async ValueTask<object?> InvokeAsync(EndpointFilterInvocationContext context, EndpointFilterDelegate next)
     {
-        Debug.Assert(context != null, nameof(context) + " != null");
+        ArgumentNullException.ThrowIfNull(context);
+        ArgumentNullException.ThrowIfNull(next);
+
         var endpoint = context.HttpContext.GetEndpoint();
 
         var declaredType = endpoint?.Metadata
@@ -43,23 +37,19 @@ public class DeprecatedEndpointFilter : IEndpointFilter
             .Cast<DeprecatedAttribute>()
             .FirstOrDefault();
 
-        context.HttpContext.Response.Headers.Append("x-Deprecated", "n/a");
-        context.HttpContext.Response.Headers.Append("x-EndOfLife", "n/a");
-
         if (deprecatedAttr != null)
         {
-            context.HttpContext.Response.Headers.Append("x-Deprecated", deprecatedAttr.DeprecatedDate.ToString(CultureInfo.InvariantCulture));
-            context.HttpContext.Response.Headers.Append("x-EndOfLife", deprecatedAttr.EndOfLifeDate.ToString(CultureInfo.InvariantCulture));
+            context.HttpContext.Response.Headers["x-Deprecated"] = deprecatedAttr.DeprecatedDate.ToString(CultureInfo.InvariantCulture);
+            context.HttpContext.Response.Headers["x-EndOfLife"] = deprecatedAttr.EndOfLifeDate.ToString(CultureInfo.InvariantCulture);
 
             if (deprecatedAttr.EndOfLifeDate < DateOnly.FromDateTime(DateTime.UtcNow))
             {
-                return Results.Problem("This_endpoint_has_been_deprecated_and_is_no_longer_available",
+                return Results.Problem("This endpoint has been deprecated and is no longer available",
                     null,
                     StatusCodes.Status410Gone);
             }
         }
 
-        Debug.Assert(next != null, nameof(next) + " != null");
         return await next(context).ConfigureAwait(false);
     }
 }

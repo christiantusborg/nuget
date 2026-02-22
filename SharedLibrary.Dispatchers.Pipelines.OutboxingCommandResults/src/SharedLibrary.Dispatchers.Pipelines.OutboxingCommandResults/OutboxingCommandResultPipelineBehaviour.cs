@@ -1,5 +1,4 @@
-﻿using System.Diagnostics;
-using System.Reflection;
+﻿using System.Reflection;
 using System.Text.Json;
 using QuVian.SharedLibrary.Basics.Dispatchers;
 using QuVian.SharedLibrary.Dispatchers.Pipelines.OutboxingCommandResults.Models;
@@ -49,9 +48,10 @@ public sealed class
     {
         var response = await next().ConfigureAwait(false);
 
-        Debug.Assert(response != null, nameof(response) + " != null");
+        if (response is null) return response!;
 
         // Get the inner type from the generic type of the response
+        if (!response.GetType().IsGenericType) return response;
         var innerType = response.GetType().GetGenericArguments()[0];
 
         // Get interfaces that are assignable from IMessageQueue excluding IMessageQueue itself

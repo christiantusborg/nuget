@@ -46,7 +46,7 @@ public static class EndpointHasFileOverwrite
         var foundResult = foundResultGetTypes.FirstOrDefault(t => t.FullName == className && t.IsClass);
 
         var interfaceType = typeof(IEndpointOverwrite);
-        if (foundResult is null && !interfaceType.IsAssignableFrom(foundResult))
+        if (foundResult is null || !interfaceType.IsAssignableFrom(foundResult))
         {
             uri = null;
             return false;

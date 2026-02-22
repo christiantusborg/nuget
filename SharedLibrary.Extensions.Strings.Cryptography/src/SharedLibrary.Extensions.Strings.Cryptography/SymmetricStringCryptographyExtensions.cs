@@ -9,7 +9,7 @@ namespace QuVian.SharedLibrary.Extensions.Strings.Cryptography;
 [SuppressMessage("ReSharper", "ConvertToUsingDeclaration")]
 public static class SymmetricStringCryptographyExtensions
 {
-    public static bool SymmetricEncrypt<T>(this string plainText, Type  type   ,out string? encryptedText)
+    public static bool SymmetricEncrypt(this string plainText, Type type, out string? encryptedText)
     {
         ArgumentNullException.ThrowIfNull(type);
         return SymmetricEncrypt(plainText, type.Name,out encryptedText);

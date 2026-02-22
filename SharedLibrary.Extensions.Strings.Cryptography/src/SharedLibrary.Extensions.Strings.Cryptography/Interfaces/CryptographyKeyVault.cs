@@ -6,18 +6,16 @@ public class CryptographyKeyVault : ICryptographyKeyVault
 {
     public Task CreateAsymmetricAsync(string keyName)
     {
-        using (RSA rsa = RSA.Create(2048)) // Use 2048-bit RSA keys
-        {
-            // File paths for saving the keys
-            string privateKeyPath = keyName + ".pri";
-            string publicKeyPath = keyName + ".pub";
+        using var rsa = RSA.Create(2048); // Use 2048-bit RSA keys
+        // File paths for saving the keys
+        string privateKeyPath = keyName + ".pri";
+        string publicKeyPath = keyName + ".pub";
 
-            // Save the keys to files
+        // Save the keys to files
 
-            File.WriteAllText(privateKeyPath, Convert.ToBase64String(rsa.ExportRSAPrivateKey()));
-            File.WriteAllText(publicKeyPath, Convert.ToBase64String(rsa.ExportRSAPublicKey()));
-            Console.WriteLine("Keys saved successfully.");
-        }
+        File.WriteAllText(privateKeyPath, Convert.ToBase64String(rsa.ExportRSAPrivateKey()));
+        File.WriteAllText(publicKeyPath, Convert.ToBase64String(rsa.ExportRSAPublicKey()));
+        Console.WriteLine("Keys saved successfully.");
 
         return Task.CompletedTask;
     }
@@ -63,7 +61,7 @@ public class CryptographyKeyVault : ICryptographyKeyVault
         switch (keyType)
         {
             case KeyType.Symmetric:
-                symmetric = await File.ReadAllTextAsync(keyName + "sym");
+                symmetric = await File.ReadAllTextAsync(keyName + ".sym");
                 Console.WriteLine("Private key loaded successfully.");
                 break;
             case KeyType.AsymmetricPublic:

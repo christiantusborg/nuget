@@ -34,7 +34,7 @@ public static class EndpointV1AdjunctServiceCollectionExtensions
         services.AddSingleton<IEndpointTag, EndpointAttributeTag>();
         services.AddSingleton<IEndpointTag, EndpointTagAutomatic>();
 
-        services.AddSingleton<IEndpointSummaryOverwrite, EndpointAttributeSummery>();
+        services.AddSingleton<IEndpointSummaryOverwrite, EndpointAttributeSummary>();
         services.AddSingleton<IEndpointSummaryOverwrite, EndpointAutomaticSummary>();
 
         services.AddSingleton<IEndpointDescriptionOverwrite, EndpointAutomaticDescription>();

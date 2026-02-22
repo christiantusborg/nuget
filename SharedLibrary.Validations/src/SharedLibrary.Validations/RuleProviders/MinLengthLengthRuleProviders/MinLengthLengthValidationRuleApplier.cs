@@ -18,7 +18,7 @@ public class MinLengthLengthValidationRuleApplier<T> : IValidationRuleApplier<T>
     {
         _property = property;
 
-        _minLength = int.MaxValue;
+        _minLength = 1;
         var attribute = property.GetCustomAttribute<MinLengthAttribute>();
         if (attribute != null) _minLength = attribute.Value;
     }

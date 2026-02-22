@@ -1,6 +1,6 @@
 namespace QuVian.SharedLibrary.Validations.Interfaces;
 
-public interface IFormattedmessageplaceholdervalues
+public interface IFormattedMessagePlaceholderValues
 {
     /// <summary>
     /// Gets or sets the value of a placeholder in a formatted message.

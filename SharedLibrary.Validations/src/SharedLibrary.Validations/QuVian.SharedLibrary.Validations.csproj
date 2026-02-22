@@ -8,7 +8,7 @@
     <PackageId>QuVian.SharedLibrary.Validations</PackageId>
     <Authors>QuVian SharedLibrary Team</Authors>
     <Company>QuVian Aps</Company>
-    <Copyright>Â© 2025 QuVian. All rights reserved.</Copyright>
+    <Copyright>© 2025 QuVian. All rights reserved.</Copyright>
     <Description>Provides HATEOAS support for hypermedia-driven APIs with HateoasBaseResponse, HateoasLink, and HateoasLinksHelper.</Description>
     <PackageReleaseNotes>Added HATEOAS support with HateoasBaseResponse, HateoasLink, and HateoasLinksHelper for hypermedia navigation.</PackageReleaseNotes>
     <PackageTags>hateoas,hypermedia,rest-api,links,api-navigation </PackageTags>

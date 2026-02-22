@@ -21,7 +21,7 @@ public static class EndpointHasFileAppend
             .FirstOrDefault(t => t.FullName == className && t.IsClass);
 
         var interfaceType = typeof(IEndpointAppend);
-        if (foundResult is null && !interfaceType.IsAssignableFrom(foundResult))
+        if (foundResult is null || !interfaceType.IsAssignableFrom(foundResult))
         {
             uri = null;
             return false;

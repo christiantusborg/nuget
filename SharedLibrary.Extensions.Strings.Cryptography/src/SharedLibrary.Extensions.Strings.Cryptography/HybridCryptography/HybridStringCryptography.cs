@@ -44,7 +44,7 @@ public class HybridStringCryptography : IHybridStringCryptography
 
     public async Task<string> HybridDecryptAsync(string encryptedText, string privateKey)
     {
-        var  encryptedTextSplit = encryptedText.Split("#");
+        var encryptedTextSplit = encryptedText.Split('#', 2);
         var symmetricKey = encryptedTextSplit.Last();
         var textEncrypted = encryptedTextSplit.First();
 

@@ -18,7 +18,7 @@ public sealed class LogInterceptorDefaultLogLevelAttribute : Attribute
     /// <summary>
     /// Initializes a new instance of the <see cref="LogInterceptorDefaultLogLevelAttribute" /> class.
     /// </summary>
-    /// <param name="logLevel">The log level.</param
+    /// <param name="logLevel">The log level.</param>
     public LogInterceptorDefaultLogLevelAttribute([Required] LogLevel logLevel = LogLevel.Critical)
     {
         LogLevel = logLevel;

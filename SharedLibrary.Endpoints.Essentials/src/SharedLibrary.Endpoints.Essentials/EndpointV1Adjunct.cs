@@ -2,7 +2,6 @@
 // The .NET Foundation licenses this file to you under the MIT license.
 
 using System.ComponentModel;
-using System.Diagnostics;
 using System.Diagnostics.CodeAnalysis;
 using Microsoft.Extensions.DependencyInjection;
 using QuVian.SharedLibrary.Endpoints.Interfaces;
@@ -39,7 +38,8 @@ public static class EndpointV1Adjunct
     [SuppressMessage("Design", "CA1055:URI-like return values should not be strings")]
     public static string Get(Type endpointType, EndpointAdjunctType type, Delegate handler)
     {
-        Debug.Assert(_serviceProvider != null, nameof(_serviceProvider) + " != null - No EndpointV1Adjunct.Initialize() called.");
+        if (_serviceProvider is null)
+            throw new InvalidOperationException("No EndpointV1Adjunct.Initialize() called.");
 
         var result = type switch
         {
@@ -55,9 +55,9 @@ public static class EndpointV1Adjunct
         {
             EndpointAdjunctType.Summary => GetEndpointAdjunctTypeAppend<IEndpointSummaryAppend>(endpointType, handler),
             EndpointAdjunctType.Description => GetEndpointAdjunctTypeAppend<IEndpointDescriptionAppend>(endpointType, handler),
-            EndpointAdjunctType.Uri => String.Empty,
-            EndpointAdjunctType.Tag => String.Empty,
-            EndpointAdjunctType.Name => String.Empty,
+            EndpointAdjunctType.Uri => string.Empty,
+            EndpointAdjunctType.Tag => string.Empty,
+            EndpointAdjunctType.Name => string.Empty,
             _ => throw new InvalidEnumArgumentException($"Unknown action: {nameof(EndpointAdjunctType)}")
         };
 
@@ -81,7 +81,7 @@ public static class EndpointV1Adjunct
                 return name;
         }
 
-        return String.Empty;
+        return string.Empty;
     }
 
     /// <summary>
@@ -95,7 +95,7 @@ public static class EndpointV1Adjunct
         where T : IEndpointAppend
     {
         var endpointAdjuncts = _serviceProvider.GetServices<T>();
-        var result = String.Empty;
+        var result = string.Empty;
         foreach (var endpointAdjunct in endpointAdjuncts)
         {
             if (endpointAdjunct.TryGet(classType,out var name,handler))

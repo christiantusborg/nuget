@@ -7,7 +7,7 @@ namespace QuVian.SharedLibrary.Basics.SuccessOrFailures.Helpers;
 /// representing 'Success or Failure' scenarios. This class facilitates type checking,
 /// response creation, and exception handling to streamline success or failure workflows.
 /// </summary>
-public class SuccessOrFailureAssistant : ISuccessOrFailureAssistant
+public sealed class SuccessOrFailureAssistant : ISuccessOrFailureAssistant
 {
     /// <summary>
     /// Determines whether the specified type is a generic type of <see cref="SuccessOrFailure{TSuccess}"/>.

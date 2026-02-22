@@ -1,7 +1,7 @@
 namespace QuVian.SharedLibrary.Basics.DataClassifications;
 
 [AttributeUsage(AttributeTargets.Property)]
-public class DataClassificationAttribute : Attribute
+public sealed class DataClassificationAttribute : Attribute
 {
     public ClassificationLevels Level { get; }
     public string Reason { get; }

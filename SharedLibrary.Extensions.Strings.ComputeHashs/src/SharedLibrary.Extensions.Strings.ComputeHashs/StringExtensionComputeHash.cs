@@ -7,6 +7,7 @@ public static class StringExtensionComputeHash
 {
     public static string ComputeHash(this string rawData)
     {
+        ArgumentNullException.ThrowIfNull(rawData);
         // Create a SHA256
         using SHA256 sha256Hash = SHA256.Create();
         // ComputeHash - returns byte array

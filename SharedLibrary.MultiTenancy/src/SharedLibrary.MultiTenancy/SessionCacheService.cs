@@ -23,7 +23,7 @@ public class SessionCacheService(
         if (sessionEncrypted is not null)
         {
             var sessionDeEncrypted =
-              await  hybridStringCryptography.HybridDecryptAsync(sessionEncrypted,typeof(SessionCacheResult));
+                await hybridStringCryptography.HybridDecryptAsync(sessionEncrypted, typeof(SessionCacheResult)).ConfigureAwait(false);
 
             var session = JsonSerializer.Deserialize<SessionCacheResult>(sessionDeEncrypted);
 
@@ -53,7 +53,7 @@ public class SessionCacheService(
             return null;
         }
 
-        var decryptedConnectionString = await hybridStringCryptography.HybridDecryptAsync(databaseConnectionStrings.ConnectionStringEncrypted,typeof(SessionCacheService));
+        var decryptedConnectionString = await hybridStringCryptography.HybridDecryptAsync(databaseConnectionStrings.ConnectionStringEncrypted, typeof(SessionCacheService)).ConfigureAwait(false);
 
         var sessionDatabaseResponse = new SessionCacheResult
         {

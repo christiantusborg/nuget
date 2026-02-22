@@ -1,4 +1,3 @@
-using System.Diagnostics;
 using Microsoft.AspNetCore.Http;
 
 namespace QuVian.SharedLibrary.Endpoints.Hateoas;
@@ -98,8 +97,9 @@ public static class HateoasLinksHelper
     private static List<HateoasLink> Get(IHttpContextAccessor httpContextAccessor, Guid id, HateoasType type, bool isUndeleted)
     {
 
-        Debug.Assert(httpContextAccessor != null, nameof(httpContextAccessor) + " != null");
-        Debug.Assert(httpContextAccessor.HttpContext != null, "httpContextAccessor.HttpContext != null");
+        ArgumentNullException.ThrowIfNull(httpContextAccessor);
+        if (httpContextAccessor.HttpContext is null)
+            throw new InvalidOperationException("HttpContext is not available.");
 
         var path = httpContextAccessor.HttpContext.Request.Path.Value ?? string.Empty;
 
@@ -120,7 +120,7 @@ public static class HateoasLinksHelper
             result.Add(new HateoasLink(path + "/", "update", "PUT"));
 
             result.Add(isUndeleted
-                ? new HateoasLink( path + "/" + "/undelete","undelete", "PUT")
+                ? new HateoasLink( path + "/undelete","undelete", "PUT")
                 : new HateoasLink( path + "/", "delete", "DELETE"));
         }
 

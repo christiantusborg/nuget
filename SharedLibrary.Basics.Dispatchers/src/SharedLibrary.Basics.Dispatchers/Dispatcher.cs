@@ -75,7 +75,7 @@ public sealed class Dispatcher(IServiceProvider serviceProvider) : IDispatcher
 
                 var handleMethod = bt.GetMethod("HandleAsync");
                 if (handleMethod is null)
-                    throw new InvalidOperationException($"Behavior '{bt.Name}' does not contain a 'Handle' method.");
+                    throw new InvalidOperationException($"Behavior '{bt.Name}' does not contain a 'HandleAsync' method.");
                 return handleMethod;
             });
 

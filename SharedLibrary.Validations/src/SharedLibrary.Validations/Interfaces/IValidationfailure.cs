@@ -1,29 +1,25 @@
-using System.Diagnostics.CodeAnalysis;
-
 namespace QuVian.SharedLibrary.Validations.Interfaces;
 
-[SuppressMessage("ReSharper", "UnusedMember.Global")]
-[SuppressMessage("ReSharper", "InconsistentNaming")]
-public interface IValidationfailure
+public interface IValidationFailure
 {
-    /// <inheritdoc cref="IValidationfailure" />
-    string propertyName { get; set; }
+    /// <inheritdoc cref="IValidationFailure" />
+    string PropertyName { get; set; }
 
-    /// <inheritdoc cref="IValidationfailure" />
-    string errorMessage { get; set; }
+    /// <inheritdoc cref="IValidationFailure" />
+    string ErrorMessage { get; set; }
 
-    /// <inheritdoc cref="IValidationfailure" />
-    object attemptedValue { get; set; }
+    /// <inheritdoc cref="IValidationFailure" />
+    object AttemptedValue { get; set; }
 
-    /// <inheritdoc cref="IValidationfailure" />
-    object customState { get; set; }
+    /// <inheritdoc cref="IValidationFailure" />
+    object CustomState { get; set; }
 
-    /// <inheritdoc cref="IValidationfailure" />
-    int severity { get; set; }
+    /// <inheritdoc cref="IValidationFailure" />
+    int Severity { get; set; }
 
-    /// <inheritdoc cref="IValidationfailure" />
-    string errorCode { get; set; }
+    /// <inheritdoc cref="IValidationFailure" />
+    string ErrorCode { get; set; }
 
-    /// <inheritdoc cref="IValidationfailure" />
-    IFormattedmessageplaceholdervalues formattedMessagePlaceholderValues { get; set; }
+    /// <inheritdoc cref="IValidationFailure" />
+    IFormattedMessagePlaceholderValues FormattedMessagePlaceholderValues { get; set; }
 }

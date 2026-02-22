@@ -12,7 +12,7 @@ public interface IValidationFailure
     /// <summary>
     /// Gets or sets the name of the property that caused the validation failure.
     /// </summary>
-    string propertyName { get; set; }
+    string PropertyName { get; set; }
 
     /// <summary>
     /// Gets or sets the error message associated with a validation failure.
@@ -21,7 +21,7 @@ public interface IValidationFailure
     /// This property provides a description of the validation error encountered. It serves as a communication mechanism
     /// to indicate what went wrong during validation processes.
     /// </remarks>
-    string errorMessage { get; set; }
+    string ErrorMessage { get; set; }
 
     /// <summary>
     /// Gets or sets the value that was attempted during the validation process.
@@ -30,7 +30,7 @@ public interface IValidationFailure
     /// This property holds the input value that failed validation. It may be useful for logging
     /// or providing detailed error messages, as it captures the specific data that caused the validation failure.
     /// </remarks>
-    object attemptedValue { get; set; }
+    object AttemptedValue { get; set; }
 
     /// <summary>
     /// Gets or sets a custom state object associated with the validation failure.
@@ -40,7 +40,7 @@ public interface IValidationFailure
     /// about the validation result. It can be utilized to store metadata or supplementary
     /// context specific to the validation failure.
     /// </remarks>
-    object customState { get; set; }
+    object CustomState { get; set; }
 
     /// <summary>
     /// Represents the severity level of a validation failure.
@@ -48,7 +48,7 @@ public interface IValidationFailure
     /// <remarks>
     /// This property indicates the significance of the validation issue and can be used to determine how critical the failure is.
     /// </remarks>
-    int severity { get; set; }
+    int Severity { get; set; }
 
     /// <summary>
     /// Gets or sets the error code associated with the validation failure.
@@ -56,7 +56,7 @@ public interface IValidationFailure
     /// <remarks>
     /// The error code is a unique identifier that represents the specific type of validation failure.
     /// </remarks>
-    string errorCode { get; set; }
+    string ErrorCode { get; set; }
 
     /// <summary>
     /// Gets or sets the placeholder values used in the formatted error message for validation failures.
@@ -65,5 +65,5 @@ public interface IValidationFailure
     /// This property contains detailed placeholder information such as the property name and property value,
     /// allowing for customized or parameterized error message formatting.
     /// </remarks>
-    IFormattedmessageplaceholdervalues FormattedMessagePlaceholderValues { get; set; }
+    IFormattedMessagePlaceholderValues FormattedMessagePlaceholderValues { get; set; }
 }

@@ -28,5 +28,5 @@ public sealed class OutboxingCommandResult : IEntity
     /// <value>
     /// The date and time when the object was created.
     /// </value>
-    public DateTime CreatedAt { get; set; }
+    public required DateTime CreatedAt { get; set; }
 }

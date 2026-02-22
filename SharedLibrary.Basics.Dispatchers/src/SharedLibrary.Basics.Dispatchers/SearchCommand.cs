@@ -9,6 +9,6 @@ public class SearchCommand
     public bool IncludeDeleted { get; set; }
     public int Page { get; set; }
     public int PageLength { get; set; }
-    public int Skip => (Page - 1) * PageLength;
+    public int Skip => Math.Max(0, (Page - 1) * PageLength);
     public int Take => PageLength;
 }

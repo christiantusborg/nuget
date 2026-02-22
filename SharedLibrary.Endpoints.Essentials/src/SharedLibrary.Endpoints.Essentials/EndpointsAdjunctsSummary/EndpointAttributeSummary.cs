@@ -6,7 +6,7 @@ namespace QuVian.SharedLibrary.Endpoints.Essentials.EndpointsAdjunctsSummary;
 /// <summary>
 /// Provides functionality to extract and manage summary attributes for endpoint classes.
 /// </summary>
-public class EndpointAttributeSummery : IEndpointSummaryOverwrite
+public class EndpointAttributeSummary : IEndpointSummaryOverwrite
 {
     /// <summary>
     /// Attempts to retrieve the summary string associated with a given class type's
@@ -26,14 +26,14 @@ public class EndpointAttributeSummery : IEndpointSummaryOverwrite
     /// true if the <see cref="SummaryAttribute"/> is present and its summary is successfully retrieved;
     /// otherwise, false.
     /// </returns>
-    public bool TryGet(Type classType,out string? name, Delegate handler)
+    public bool TryGet(Type classType, out string? name, Delegate handler)
     {
         var attribute = classType.GetCustomAttribute<SummaryAttribute>();
 
         // If the attribute exists, return the URI; otherwise, return null or throw an exception
         if (attribute != null)
         {
-            name =  attribute.Summary;
+            name = attribute.Summary;
             return true;
         }
 

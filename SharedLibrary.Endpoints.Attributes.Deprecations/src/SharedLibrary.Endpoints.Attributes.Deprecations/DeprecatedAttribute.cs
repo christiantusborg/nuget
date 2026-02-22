@@ -25,21 +25,21 @@ public sealed class DeprecatedAttribute : Attribute
     ///     The number of days after the deprecation date to mark the endpoint as end-of-life. The
     ///     default is 180 days.
     /// </param>
-    public DeprecatedAttribute(int year, int month, int day, int DaysToEndOfLife = 180)
+    public DeprecatedAttribute(int year, int month, int day, int daysToEndOfLife = 180)
     {
         DeprecatedDate = new DateOnly(year, month, day);
-        EndOfLifeDate = DeprecatedDate.AddDays(DaysToEndOfLife);
+        EndOfLifeDate = DeprecatedDate.AddDays(daysToEndOfLife);
     }
 
     /// <summary>
     ///     Gets the date on which the endpoint was marked as deprecated.
     /// </summary>
-    public DateOnly DeprecatedDate { get; internal set; }
+    public DateOnly DeprecatedDate { get; init; }
 
     /// <summary>
     ///     Gets the end-of-life date of the endpoint, after which it may no longer be available or supported.
     /// </summary>
     [SuppressMessage("ReSharper", "UnusedAutoPropertyAccessor.Global")]
-    public DateOnly EndOfLifeDate { get; internal set; }
+    public DateOnly EndOfLifeDate { get; init; }
 }
 

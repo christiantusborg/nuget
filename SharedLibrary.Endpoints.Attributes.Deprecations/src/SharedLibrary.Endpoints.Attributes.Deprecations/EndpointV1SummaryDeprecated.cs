@@ -20,7 +20,7 @@ public class EndpointV1SummaryDeprecated : IEndpointSummaryAppend
         var eofDeprecated = string.Empty;
         if (deprecatedAttribute == null)
         {
-            name = String.Empty;
+            name = string.Empty;
             return true;
         }
 

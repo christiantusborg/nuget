@@ -142,8 +142,6 @@ public class LogInterceptorDefault : IInterceptor
                 {
                     ArgumentType = argumentValue.GetType().FullName, Value = json
                 };
-
-                arguments[argumentsCount] = arguments.GetType().Name + (json == null ? "NotSerialized" : "");
             }
 
             sb.Append($"{parameterInfo.Name}:{{{argumentsCount}}} ");
@@ -160,6 +158,7 @@ public class LogInterceptorDefault : IInterceptor
         {
             _logger.LogCritical($"{nameof(LogInterceptorDefault)} failed invocation.Proceed()  Method: {{0}}, Exception {{1}} ",
                 invocation.Method, ex);
+            throw;
         }
         finally
         {
@@ -224,16 +223,16 @@ public class LogInterceptorDefault : IInterceptor
         }
 
 
-        var isSuccess = (bool)IsSuccessField.GetValue(response)!;
+        var isSuccess = (bool)response.GetType().GetField("IsSuccess", BindingFlags.NonPublic | BindingFlags.Instance)?.GetValue(response)!;
 
         if (isSuccess)
         {
-            var eitherSuccess = SuccessField.GetValue(response);
+            var eitherSuccess = response.GetType().GetField("success", BindingFlags.NonPublic | BindingFlags.Instance)?.GetValue(response);
             var result = SerializeObject(eitherSuccess!);
             return result;
         }
 
-        var eitherException = (SuccessOrFailureException)FaultedField.GetValue(response)!;
+        var eitherException = (SuccessOrFailureException)response.GetType().GetField("faulted", BindingFlags.NonPublic | BindingFlags.Instance)?.GetValue(response)!;
         var eitherExceptionResult = SerializeObject(eitherException.ToResult());
         return eitherExceptionResult;
     }
@@ -314,7 +313,7 @@ public class LogInterceptorDefault : IInterceptor
 ///     Implements the <see cref="Newtonsoft.Json.Serialization.DefaultContractResolver" />.
 /// </summary>
 /// <seealso cref="Newtonsoft.Json.Serialization.DefaultContractResolver" />
-public class IgnorePropertiesResolver : DefaultContractResolver
+internal class IgnorePropertiesResolver : DefaultContractResolver
 {
     /// <summary>
     ///     Initializes a new instance of the <see cref="IgnorePropertiesResolver" /> class.

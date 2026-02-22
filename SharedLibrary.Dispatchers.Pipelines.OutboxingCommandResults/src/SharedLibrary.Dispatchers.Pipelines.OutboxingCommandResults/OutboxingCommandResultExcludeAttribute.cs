@@ -1,5 +1,6 @@
 namespace QuVian.SharedLibrary.Dispatchers.Pipelines.OutboxingCommandResults;
 
-public class OutboxingCommandResultExcludeAttribute : Attribute
+[AttributeUsage(AttributeTargets.Property, AllowMultiple = false)]
+public sealed class OutboxingCommandResultExcludeAttribute : Attribute
 {
 }

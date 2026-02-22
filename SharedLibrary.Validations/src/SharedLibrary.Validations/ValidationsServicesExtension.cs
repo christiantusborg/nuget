@@ -85,7 +85,7 @@ public static class ValidationsServicesExtension
         services.TryAddTransient(typeof(IValidationRuleProvider<>), typeof(GreaterThanValidationRuleProvider<>));
         services.TryAddTransient(typeof(IValidationRuleProvider<>), typeof(PastDateValidationRuleProvider<>));
         services.TryAddTransient(typeof(IValidationRuleProvider<>), typeof(FutureDateValidationRuleProvider<>));
-        services.TryAddTransient(typeof(IValidationRuleProvider<>), typeof(EmailAddressValidationRuleApplier<>));
+        services.TryAddTransient(typeof(IValidationRuleProvider<>), typeof(EmailAddressValidationRuleProvider<>));
         services.TryAddTransient(typeof(IValidationRuleProvider<>), typeof(UrlValidationRuleProvider<>));
         return services;
     }

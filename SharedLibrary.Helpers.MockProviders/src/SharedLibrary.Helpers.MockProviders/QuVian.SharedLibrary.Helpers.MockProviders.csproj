@@ -8,7 +8,7 @@
     <PackageId>QuVian.SharedLibrary.Helpers.MockProviders</PackageId>
     <Authors>QuVian SharedLibrary Team</Authors>
     <Company>QuVian Aps</Company>
-    <Copyright>Â© 2025 QuVian. All rights reserved.</Copyright>
+    <Copyright>© 2025 QuVian. All rights reserved.</Copyright>
     <Description><![CDATA[
 Provides mockable system time and GUID providers to enhance testability in .NET applications.
 Includes IDateTimeProvider and IGuidProvider interfaces with default implementations, designed

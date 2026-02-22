@@ -3,23 +3,23 @@
 namespace QuVian.SharedLibrary.Validations.Interfaces;
 
 [SuppressMessage("Usage", "CA2227:Collection properties should be read only")]
-public interface IValidationfailures
+public interface IValidationFailures
 {
-    /// <inheritdoc cref="IValidationfailures" />
+    /// <inheritdoc cref="IValidationFailures" />
     string Command { get; set; }
 
-    /// <inheritdoc cref="IValidationfailures" />
+    /// <inheritdoc cref="IValidationFailures" />
     Dictionary<string, string> CommandValues { get; set; }
 
-    /// <inheritdoc cref="IValidationfailures" />
+    /// <inheritdoc cref="IValidationFailures" />
     string Origin { get; set; }
 
-    /// <inheritdoc cref="IValidationfailures" />
+    /// <inheritdoc cref="IValidationFailures" />
     int HttpStatusCode { get; set; }
 
-    /// <inheritdoc cref="IValidationfailures" />
+    /// <inheritdoc cref="IValidationFailures" />
     string Message { get; set; }
 
-    /// <inheritdoc cref="IValidationfailures" />
-    public IValidationfailure[]? ValidationFailures { get; set; }
+    /// <inheritdoc cref="IValidationFailures" />
+    public IValidationFailure[]? ValidationFailures { get; set; }
 }

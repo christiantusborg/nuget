@@ -26,7 +26,7 @@ public sealed class AuditLogPipelineBehaviour<TRequest, TResponse>(
         var claimsPrincipal = httpContextAccessor.HttpContext?.User;
         var userId = "System".AsDeterministicGuid();
 
-        var claimsPrincipalUserId = claimsPrincipal!.GetUserId();
+        var claimsPrincipalUserId = claimsPrincipal?.GetUserId();
 
         if (claimsPrincipalUserId != Guid.Empty)
         {

@@ -8,7 +8,7 @@
     <PackageId>QuVian.SharedLibrary.Basics.Dispatchers</PackageId>
     <Authors>QuVian SharedLibrary Team</Authors>
     <Company>QuVian Aps</Company>
-    <Copyright>Ã‚Â© 2025 QuVian. All rights reserved.</Copyright>
+    <Copyright>© 2025 QuVian. All rights reserved.</Copyright>
     <Description><![CDATA[
 This package provides an implementation of the `Mediator` pattern for .NET 9.0 applications.
 It serves as a foundation for building highly modular, scalable, and testable request handling pipelines,
