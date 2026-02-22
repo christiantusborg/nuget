@@ -1,0 +1,47 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{C24FFB6E-A1EC-45A4-8A88-8826057704E6}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "documentation", "documentation", "{D30316E3-E60A-4F4D-8281-71EBE3B95B87}"
+	ProjectSection(SolutionItems) = preProject
+		documentation\GetEmployeeId.md = documentation\GetEmployeeId.md
+		documentation\GetIat.md = documentation\GetIat.md
+		documentation\GetEmailId.md = documentation\GetEmailId.md
+		documentation\GetOrganizationId.md = documentation\GetOrganizationId.md
+		documentation\GetRefreshTokenVerifier.md = documentation\GetRefreshTokenVerifier.md
+		documentation\GetSessionId.md = documentation\GetSessionId.md
+		documentation\GetUserId.md = documentation\GetUserId.md
+		README.md = README.md
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuVian.SharedLibrary.Extensions.ClaimsPrincipalExtensions", "src\QuVian.SharedLibrary.Extensions.ClaimsPrincipalExtensions\QuVian.SharedLibrary.Extensions.ClaimsPrincipalExtensions.csproj", "{310DC1C6-8E1E-476B-B52A-C17348391488}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuVian.SharedLibrary.Extensions.ClaimsPrincipalExtensions.Tests", "src\QuVian.SharedLibrary.Extensions.ClaimsPrincipalExtensions.Tests\QuVian.SharedLibrary.Extensions.ClaimsPrincipalExtensions.Tests.csproj", "{854FE5B9-F0F4-48EF-B877-9D05946B9DCA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuVian.SharedLibrary.Extensions.ClaimsPrincipalExtensions.Demo", "src\QuVian.SharedLibrary.Extensions.ClaimsPrincipalExtensions.Demo\QuVian.SharedLibrary.Extensions.ClaimsPrincipalExtensions.Demo.csproj", "{3B0D9DFA-7B90-4C55-93DD-1599E885EB54}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{310DC1C6-8E1E-476B-B52A-C17348391488}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{310DC1C6-8E1E-476B-B52A-C17348391488}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{310DC1C6-8E1E-476B-B52A-C17348391488}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{310DC1C6-8E1E-476B-B52A-C17348391488}.Release|Any CPU.Build.0 = Release|Any CPU
+		{854FE5B9-F0F4-48EF-B877-9D05946B9DCA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{854FE5B9-F0F4-48EF-B877-9D05946B9DCA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{854FE5B9-F0F4-48EF-B877-9D05946B9DCA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{854FE5B9-F0F4-48EF-B877-9D05946B9DCA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3B0D9DFA-7B90-4C55-93DD-1599E885EB54}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B0D9DFA-7B90-4C55-93DD-1599E885EB54}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B0D9DFA-7B90-4C55-93DD-1599E885EB54}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3B0D9DFA-7B90-4C55-93DD-1599E885EB54}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{310DC1C6-8E1E-476B-B52A-C17348391488} = {C24FFB6E-A1EC-45A4-8A88-8826057704E6}
+		{854FE5B9-F0F4-48EF-B877-9D05946B9DCA} = {C24FFB6E-A1EC-45A4-8A88-8826057704E6}
+		{3B0D9DFA-7B90-4C55-93DD-1599E885EB54} = {C24FFB6E-A1EC-45A4-8A88-8826057704E6}
+	EndGlobalSection
+EndGlobal

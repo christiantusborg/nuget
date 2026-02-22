@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.1</Version>
+    <PackageId>QuVian.SharedLibrary.Filters.Essentials</PackageId>
+    <Authors>QuVian SharedLibrary Team</Authors>
+    <Company>QuVian Aps</Company>
+    <Copyright>Â© 2025 QuVian. All rights reserved.</Copyright>
+    <Description>Provides essential filtering and sorting classes for use in queryable data sources, including support for common filter operations and sorting directions.</Description>
+    <PackageReleaseNotes>
+      Initial release of QuVian.SharedLibrary.Filters.Essentials.
+      - Includes Filter and Sorting models.
+      - Supports operations: Equals, GreaterThan, LessThan, Contains, etc.
+      - Provides sort direction enum and sorting configuration class.
+    </PackageReleaseNotes>
+    <PackageTags>filtering;sorting;linq;search;operations;comparison;data;dotnet;library;QuVian</PackageTags>
+    <RepositoryUrl>https://dev.azure.com/QuVian/SharedLibrary/_git/SharedLibrary.Filters.Essentials</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://quvian.com/docs/sharedlibrary</PackageProjectUrl>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="[9.0.5,)" />
+  </ItemGroup>
+</Project>

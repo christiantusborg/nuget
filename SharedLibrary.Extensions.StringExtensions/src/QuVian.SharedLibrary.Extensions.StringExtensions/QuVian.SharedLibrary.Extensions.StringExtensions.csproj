@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <LangVersion>latest</LangVersion>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <Version>1.0.0</Version>
+        <PackageId>QuVian.SharedLibrary.Extensions.StringExtensions</PackageId>
+        <Authors>QuVian SharedLibrary Team</Authors>
+        <Company>QuVian Aps</Company>
+        <Copyright>© 2025 QuVian. All rights reserved.</Copyright>
+
+      <Description>This project provides a shared library of reusable string extensions for .NET applications, including methods for capitalization and deterministic GUID generation.</Description>
+
+      <RepositoryUrl>https://dev.azure.com/QuVian/SharedLibrary/_git/SharedLibrary.Extensions.StringExtensions</RepositoryUrl>
+        <RepositoryType>git</RepositoryType>
+
+      <PackageTags>dotnet,csharp,string,utilities,extensions,guid,capitalization</PackageTags>
+      <PackageLicenseExpression>MIT</PackageLicenseExpression>
+        <PackageProjectUrl>https://quvian.com/docs/sharedlibrary</PackageProjectUrl>
+      <PackageReleaseNotes>Initial release with string extensions for capitalization and deterministic GUID generation.</PackageReleaseNotes>
+      <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    </PropertyGroup>
+
+</Project>

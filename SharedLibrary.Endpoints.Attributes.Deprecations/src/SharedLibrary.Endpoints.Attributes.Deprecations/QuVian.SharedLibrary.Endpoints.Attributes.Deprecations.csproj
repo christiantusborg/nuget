@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.3</Version>
+    <PackageId>QuVian.SharedLibrary.Endpoints.Attributes.Deprecations</PackageId>
+    <Authors>QuVian SharedLibrary Team</Authors>
+    <Company>QuVian Aps</Company>
+    <Copyright>Â© 2025 QuVian. All rights reserved.</Copyright>
+    <Description>This project provides a shared library of reusable extensions and utilities for .NET applications. It includes array extensions such as circular navigation functionality and endpoint filters like Deprecations for request attrubute.</Description>
+    <PackageReleaseNotes> Initial release with circular array navigation functionality. Added ExecutionTimes to enhance request deprecations attribute</PackageReleaseNotes>
+    <PackageTags>demo, endpointfilters,endpoint-filters,deprecations,deprecations</PackageTags>
+    <RepositoryUrl>https://dev.azure.com/QuVian/SharedLibrary/_git/SharedLibrary.EndpointFilters.ExecutionTimes</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://quvian.com/docs/sharedlibrary</PackageProjectUrl>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="QuVian.SharedLibrary.Endpoints.Interfaces" Version="[1.0.0,)" />
+  </ItemGroup>
+</Project>

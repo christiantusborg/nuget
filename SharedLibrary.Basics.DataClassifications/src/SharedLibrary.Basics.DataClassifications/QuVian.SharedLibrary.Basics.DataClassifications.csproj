@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.0</Version>
+    <PackageId>QuVian.SharedLibrary.Basics.DataClassifications</PackageId>
+    <Authors>QuVian SharedLibrary Team</Authors>
+    <Company>QuVian Aps</Company>
+    <Copyright>© 2025 QuVian. All rights reserved.</Copyright>
+
+
+    <RepositoryUrl>https://dev.azure.com/QuVian/SharedLibrary/_git/SharedLibrary.Basics.DataClassifications</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://quvian.com/docs/sharedlibrary</PackageProjectUrl>
+    <Description>This project provides a shared library for data classification attributes in .NET applications, enabling structured data categorization and compliance tagging using the DataClassificationAttribute.</Description>
+    <PackageTags>dotnet,csharp,data classification,attributes,metadata,security,compliance</PackageTags>
+    <PackageReleaseNotes>Initial release with DataClassificationAttribute for marking properties with classification levels such as Public, Internal, Sensitive, Confidential, and HighlySensitive, ensuring structured data protection and compliance.</PackageReleaseNotes>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+  </PropertyGroup>
+
+</Project>

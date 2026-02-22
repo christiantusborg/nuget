@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.1</Version>
+    <PackageId>QuVian.SharedLibrary.Extensions.ArrayExtensions</PackageId>
+    <Authors>QuVian SharedLibrary Team</Authors>
+    <Company>QuVian Aps</Company>
+    <Copyright>© 2025 QuVian. All rights reserved.</Copyright>
+
+    <Description>This project provides a shared library of reusable extensions and utilities for .NET applications, including array extensions like circular navigation functionality.</Description>
+
+    <RepositoryUrl>https://dev.azure.com/QuVian/SharedLibrary/_git/SharedLibrary.Extensions.ArrayExtensions</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+
+    <PackageTags>dotnet,csharp,array,utilities,extensions,circular-navigation</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://quvian.com/docs/sharedlibrary</PackageProjectUrl>
+    <PackageReleaseNotes>Initial release with circular array navigation functionality.</PackageReleaseNotes>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+  </PropertyGroup>
+
+</Project>

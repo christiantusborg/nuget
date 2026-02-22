@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.3</Version>
+    <PackageId>QuVian.SharedLibrary.Helpers.MockProviders</PackageId>
+    <Authors>QuVian SharedLibrary Team</Authors>
+    <Company>QuVian Aps</Company>
+    <Copyright>Â© 2025 QuVian. All rights reserved.</Copyright>
+    <Description><![CDATA[
+Provides mockable system time and GUID providers to enhance testability in .NET applications.
+Includes IDateTimeProvider and IGuidProvider interfaces with default implementations, designed
+for dependency injection and unit testing flexibility.
+]]></Description>
+    <PackageReleaseNotes><![CDATA[
+- Initial release with mockable IDateTimeProvider and IGuidProvider
+- Designed for testability and dependency injection
+- Integrated with QuVian.Logging interception via LogInterceptor attributes
+- Targets .NET 9.0 with nullable and implicit usings enabled
+]]></PackageReleaseNotes>
+    <PackageTags>dotnet;csharp;mocking;unit-testing;datetime;guid;dependency-injection;quvian</PackageTags>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+    <RepositoryUrl>https://dev.azure.com/QuVian/SharedLibrary/_git/SharedLibrary.Helpers.MockProviders</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://quvian.com/docs/sharedlibrary</PackageProjectUrl>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="QuVian.SharedLibrary.Basics.LogInterceptors" Version="[1.0.7,)" />
+  </ItemGroup>
+</Project>

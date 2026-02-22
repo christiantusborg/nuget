@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+      <TargetFramework>net9.0</TargetFramework>
+      <LangVersion>latest</LangVersion>
+      <ImplicitUsings>enable</ImplicitUsings>
+      <Nullable>enable</Nullable>
+      <Version>1.0.0</Version>
+      <PackageId>QuVian.SharedLibrary.Extensions.HttpContextAccessorExtensions</PackageId>
+      <Authors>QuVian SharedLibrary Team</Authors>
+      <Company>QuVian Aps</Company>
+      <Copyright>© 2025 QuVian. All rights reserved.</Copyright>
+
+
+      <RepositoryUrl>https://dev.azure.com/QuVian/SharedLibrary/_git/SharedLibrary.Extensions.HttpContextAccessorExtensions</RepositoryUrl>
+      <RepositoryType>git</RepositoryType>
+
+      <PackageLicenseExpression>MIT</PackageLicenseExpression>
+      <PackageProjectUrl>https://quvian.com/docs/sharedlibrary</PackageProjectUrl>
+      <Description>This project provides a shared library of reusable extensions for IHttpContextAccessor in .NET applications, allowing structured extraction of User-Agent headers for client identification, browser detection, and analytics.</Description>
+      <PackageTags>dotnet,csharp,aspnetcore,user-agent,http-headers,browser-detection,security,extensions,httpcontext</PackageTags>
+      <PackageReleaseNotes>Initial release with IHttpContextAccessor extension methods for retrieving the User-Agent header from HTTP requests, ensuring safe and structured access.</PackageReleaseNotes>
+
+      <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    </PropertyGroup>
+
+
+
+
+    <ItemGroup>
+      <PackageReference Include="Microsoft.AspNetCore.Http" Version="2.2.2" />
+    </ItemGroup>
+
+</Project>
+

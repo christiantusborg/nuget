@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.1</Version>
+    <PackageId>QuVian.SharedLibrary.Interfaces.Mappers</PackageId>
+    <Authors>QuVian SharedLibrary Team</Authors>
+    <Company>QuVian Aps</Company>
+    <Copyright>© 2025 QuVian. All rights reserved.</Copyright>
+
+    <Description>Provides generic interfaces and extension methods for mapping objects between different representations in C#. Supports dependency injection, object transformation, and mapping services.</Description>
+    <PackageReleaseNotes>Initial release with mapping interfaces, update mappers, and DI registration support.</PackageReleaseNotes>
+    <PackageTags>Mapping, Object Mapping, DTO Mapping, Dependency Injection, Object Transformation, C#, .NET, IServiceCollection, AutoMapper Alternative</PackageTags>
+
+    <RepositoryUrl>https://dev.azure.com/QuVian/SharedLibrary/_git/SharedLibrary.Interfaces.Mappers</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+
+
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://quvian.com/docs/sharedlibrary</PackageProjectUrl>
+
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App"/>
+  </ItemGroup>
+
+</Project>

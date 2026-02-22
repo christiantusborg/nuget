@@ -1,0 +1,42 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{C24FFB6E-A1EC-45A4-8A88-8826057704E6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuVian.SharedLibrary.Extensions.StringExtensions", "src\QuVian.SharedLibrary.Extensions.StringExtensions\QuVian.SharedLibrary.Extensions.StringExtensions.csproj", "{594F2741-155E-4AEF-A3A0-A691E7C498F1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "documentation", "documentation", "{D30316E3-E60A-4F4D-8281-71EBE3B95B87}"
+	ProjectSection(SolutionItems) = preProject
+		documentation\ReadMe.md = documentation\ReadMe.md
+		documentation\AsDeterministicGuid.md = documentation\AsDeterministicGuid.md
+		documentation\Capitalize.md = documentation\Capitalize.md
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuVian.SharedLibrary.Extensions.StringExtensions.Demo", "src\QuVian.SharedLibrary.Extensions.StringExtensions.Demo\QuVian.SharedLibrary.Extensions.StringExtensions.Demo.csproj", "{47D74B35-C3D3-4481-859A-137EB45132FB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuVian.SharedLibrary.Extensions.StringExtensions.Tests", "src\QuVian.SharedLibrary.Extensions.StringExtensions.Tests\QuVian.SharedLibrary.Extensions.StringExtensions.Tests.csproj", "{4A0DD8A0-D7A8-49C0-BD30-79630A11D29F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{594F2741-155E-4AEF-A3A0-A691E7C498F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{594F2741-155E-4AEF-A3A0-A691E7C498F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{594F2741-155E-4AEF-A3A0-A691E7C498F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{594F2741-155E-4AEF-A3A0-A691E7C498F1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{47D74B35-C3D3-4481-859A-137EB45132FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{47D74B35-C3D3-4481-859A-137EB45132FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{47D74B35-C3D3-4481-859A-137EB45132FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{47D74B35-C3D3-4481-859A-137EB45132FB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4A0DD8A0-D7A8-49C0-BD30-79630A11D29F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A0DD8A0-D7A8-49C0-BD30-79630A11D29F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A0DD8A0-D7A8-49C0-BD30-79630A11D29F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A0DD8A0-D7A8-49C0-BD30-79630A11D29F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{594F2741-155E-4AEF-A3A0-A691E7C498F1} = {C24FFB6E-A1EC-45A4-8A88-8826057704E6}
+		{47D74B35-C3D3-4481-859A-137EB45132FB} = {C24FFB6E-A1EC-45A4-8A88-8826057704E6}
+		{4A0DD8A0-D7A8-49C0-BD30-79630A11D29F} = {C24FFB6E-A1EC-45A4-8A88-8826057704E6}
+	EndGlobalSection
+EndGlobal

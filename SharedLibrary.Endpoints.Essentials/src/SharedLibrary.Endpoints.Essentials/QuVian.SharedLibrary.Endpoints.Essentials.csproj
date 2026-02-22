@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.13</Version>
+    <PackageId>QuVian.SharedLibrary.Endpoints.Essentials</PackageId>
+    <Authors>QuVian SharedLibrary Team</Authors>
+    <Company>QuVian Aps</Company>
+    <Copyright>© 2025 QuVian. All rights reserved.</Copyright>
+    <Description><![CDATA[
+Provides metadata-driven endpoint adjuncts (URI, Summary, Description, Tag, Name) for ASP.NET Core Minimal APIs.
+Includes automatic discovery, attribute overrides, and Swagger integration for consistent and extensible API surfaces.
+Designed for QuVian's multi-tenant platform architecture.
+]]></Description>
+    <PackageReleaseNotes><![CDATA[
+- Added support for automatic route summary and description generation
+- Introduced attribute-based overrides via [Summary], [EndpointTag], and [Route]
+- Implemented adjunct chaining (append + overwrite) for descriptions and summaries
+- Integrated with Swashbuckle.AspNetCore for Swagger metadata enrichment
+- Improved error resilience and regex-based type name parsing
+- Supports .NET 9.0
+]]></PackageReleaseNotes>
+    <PackageTags>aspnetcore;endpoints;minimalapi;metadata;swagger;openapi;adjuncts;QuVian;multi-tenant;route-builder</PackageTags>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+    <RepositoryUrl>https://dev.azure.com/QuVian/SharedLibrary/_git/SharedLibrary.Endpoints.Essentials</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://quvian.com/docs/sharedlibrary</PackageProjectUrl>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="QuVian.SharedLibrary.Filters.Essentials" Version="[1.0.0,)" />
+    <PackageReference Include="Swashbuckle.AspNetCore.Annotations" Version="[8.1.2,)" />
+    <PackageReference Include="QuVian.SharedLibrary.Endpoints.Interfaces" Version="[1.0.0,)" />
+    <PackageReference Include="QuVian.SharedLibrary.Validations" Version="[1.0.4,)" />
+    <PackageReference Include="QuVian.SharedLibrary.Extensions.StringExtensions" Version="[1.0.0,)" />
+    <PackageReference Include="QuVian.SharedLibrary.Permissions" Version="[1.0.0,)" />
+    <PackageReference Include="QuVian.SharedLibrary.Basics.Dispatchers" Version="[1.0.8,)" />
+  </ItemGroup>
+</Project>

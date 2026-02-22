@@ -1,0 +1,46 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.9</Version>
+    <PackageId>QuVian.SharedLibrary.Basics.Dispatchers</PackageId>
+    <Authors>QuVian SharedLibrary Team</Authors>
+    <Company>QuVian Aps</Company>
+    <Copyright>Ã‚Â© 2025 QuVian. All rights reserved.</Copyright>
+    <Description><![CDATA[
+This package provides an implementation of the `Mediator` pattern for .NET 9.0 applications.
+It serves as a foundation for building highly modular, scalable, and testable request handling pipelines,
+including middleware and abstraction layers for request/response handling.
+]]></Description>
+    <PackageReleaseNotes><![CDATA[
+Initial release for the `Dispatcher` framework:
+- Added support for modular request processing
+- Introduced pipeline behaviors and middleware integration
+- Designed for modern .NET 9.0 modular applications
+]]></PackageReleaseNotes>
+    <PackageTags>mediator;dispatcher;dotnet9;middleware;request-handling;modular-architecture;dependency-injection;pipeline</PackageTags>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+    <RepositoryUrl>https://dev.azure.com/QuVian/SharedLibrary/_git/SharedLibrary.Basics.Dispatchers</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://quvian.com/docs/sharedlibrary</PackageProjectUrl>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="QuVian.SharedLibrary.Basics.AssemblyMarkers" Version="[1.0.0,)" />
+    <PackageReference Include="QuVian.SharedLibrary.Basics.SuccessOrFailures" Version="[1.0.3,)" />
+    <PackageReference Include="QuVian.SharedLibrary.Helpers.MockProviders" Version="[1.0.3,)" />
+    <PackageReference Include="QuVian.SharedLibrary.MessageQueues.Interfaces" Version="[1.0.0,)" />
+    <PackageReference Include="QuVian.SharedLibrary.Validations" Version="[1.0.4,)" />
+    <PackageReference Include="QuVian.SharedLibrary.Repositories.Interfaces" Version="[1.0.4,)" />
+  </ItemGroup>
+</Project>

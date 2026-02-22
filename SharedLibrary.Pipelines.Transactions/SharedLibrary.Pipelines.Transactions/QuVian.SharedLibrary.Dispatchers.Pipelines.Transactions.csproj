@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.1</Version>
+    <PackageId>QuVian.SharedLibrary.Dispatchers.Pipelines.Transactions</PackageId>
+    <Authors>QuVian SharedLibrary Team</Authors>
+    <Company>QuVian Aps</Company>
+    <Copyright>© 2025 QuVian. All rights reserved.</Copyright>
+    <Description>This package provides reusable Dispatcher pipeline extensions for .NET applications, focused on transactional support, including seamless integration with Entity Framework Core and robust pipeline middleware for executing transactional behaviors.</Description>
+    <PackageReleaseNotes>Initial release: Introduced transactional behaviors for MediatR pipelines, integration with Entity Framework Core, and support for efficient handling of end-to-end request/response transactions.</PackageReleaseNotes>
+    <PackageTags>dispatcher, transactions, entity-framework, aspnetcore, pipelines, transactional, efcore</PackageTags>
+    <RepositoryUrl>https://dev.azure.com/QuVian/SharedLibrary/_git/SharedLibrary.Pipelines.Transactions</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://quvian.com/docs/sharedlibrary</PackageProjectUrl>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="[9.0.5,)" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="QuVian.SharedLibrary.Basics.Dispatchers" Version="[1.0.8,)" />
+    <PackageReference Include="Swashbuckle.AspNetCore.SwaggerGen" Version="[8.1.2,)" />
+  </ItemGroup>
+</Project>

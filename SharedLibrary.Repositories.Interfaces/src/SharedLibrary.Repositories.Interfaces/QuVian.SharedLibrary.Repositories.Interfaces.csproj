@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.6</Version>
+    <PackageId>QuVian.SharedLibrary.Repositories.Interfaces</PackageId>
+    <Authors>QuVian SharedLibrary Team</Authors>
+    <Company>QuVian Aps</Company>
+    <Copyright>© 2025 QuVian. All rights reserved.</Copyright>
+
+    <!-- Description -->
+    <Description>
+      Provides foundational repository interfaces and domain model contracts for consistent and testable data access patterns in .NET applications.
+      Includes support for specifications, entity lifecycle tracking (CreatedAt, ModifiedAt, DeletedAt), and repository abstractions with async support.
+    </Description>
+
+    <!-- Release Notes -->
+    <PackageReleaseNotes>
+      Initial release with the following features:
+      - Generic repository interface (IRootRepository) supporting Specification Pattern.
+      - Lifecycle interfaces: ICreateAtEntity, IModifiedAtEntity, IDeletedAtEntity.
+      - Support for IQueryable application of specifications.
+      - Asynchronous methods for querying, counting, and saving changes.
+    </PackageReleaseNotes>
+
+    <!-- Tags -->
+    <PackageTags>Repository;Domain-Driven Design;Specification Pattern;Entity Lifecycle;CreatedAt;ModifiedAt;DeletedAt;DDD;Persistence;Abstraction;CQRS</PackageTags>
+
+
+    <RepositoryUrl>https://dev.azure.com/QuVian/SharedLibrary/_git/SharedLibrary.Repositories.Interfaces</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+
+
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://quvian.com/docs/sharedlibrary</PackageProjectUrl>
+
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+  </PropertyGroup>
+    <ItemGroup>
+        <FrameworkReference Include="Microsoft.AspNetCore.App"/>
+    </ItemGroup>
+    <ItemGroup>
+      <PackageReference Include="QuVian.SharedLibrary.Filters.Essentials" Version="[1.0.0,)" />
+    </ItemGroup>
+</Project>
+

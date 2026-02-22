@@ -1,0 +1,45 @@
+trigger:
+  - main  # Change this to your default branch
+
+pool:
+  name: 'mox-agents'  # Use your custom agent pool
+
+steps:
+  - task: UseDotNet@2
+    displayName: 'Install .NET SDK'
+    inputs:
+      packageType: 'sdk'
+      version: '9.x'  # Match your project’s .NET version
+
+  # ✅ Ensure NuGet authentication is set up before restore
+  - task: NuGetAuthenticate@1
+    displayName: 'Authenticate with Azure Artifacts'
+
+  # ✅ Now run dotnet restore AFTER authentication is set up
+  #- script: dotnet restore
+  #  displayName: 'Restore dependencies'
+
+  - script: dotnet restore --source "https://pkgs.dev.azure.com/QuVian/SharedLibrary/_packaging/NuGet-SharedLibrary/nuget/v3/index.json"
+    displayName: 'Restore dependencies - NuGet-SharedLibrary'
+
+  - script: dotnet build --configuration Release
+    displayName: 'Build project'
+
+  - script: |
+      for project in $(find . -name "*.csproj"); do
+        if grep -q "<GeneratePackageOnBuild>true</GeneratePackageOnBuild>" "$project"; then
+          echo "Packing project: $project"
+          dotnet pack "$project" --configuration Release --output $(Build.ArtifactStagingDirectory)
+        else
+          echo "Skipping project: $project (GeneratePackageOnBuild is not enabled)"
+        fi
+      done
+    displayName: 'Pack NuGet packages (Only if GeneratePackageOnBuild=true)'
+
+  # ✅ Use authenticated push to Azure Artifacts
+  - script: |
+      for package in $(find $(Build.ArtifactStagingDirectory) -name "*.nupkg"); do
+        echo "Publishing package: $package"
+        dotnet nuget push "$package" --source "https://pkgs.dev.azure.com/QuVian/SharedLibrary/_packaging/NuGet-SharedLibrary/nuget/v3/index.json" --api-key AzureDevOps --interactive
+      done
+    displayName: 'Push package to Azure Artifacts'

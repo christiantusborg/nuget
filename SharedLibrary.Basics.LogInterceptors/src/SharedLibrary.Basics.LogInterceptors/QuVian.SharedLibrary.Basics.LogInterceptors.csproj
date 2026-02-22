@@ -1,0 +1,48 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.7</Version>
+    <PackageId>QuVian.SharedLibrary.Basics.LogInterceptors</PackageId>
+    <Authors>QuVian SharedLibrary Team</Authors>
+    <Company>QuVian Aps</Company>
+    <Copyright>Â© 2025 QuVian. All rights reserved.</Copyright>
+    <Description><![CDATA[
+Provides advanced logging and dynamic interception for ASP.NET Core applications.
+Features structured logging, configurable log levels via attributes, deep integration
+with Castle.DynamicProxy, support for either-style error handling, and seamless ASP.NET Core DI registration.
+]]></Description>
+    <PackageReleaseNotes><![CDATA[
+- Initial release of advanced logging interceptor framework
+- Attribute-driven log level configuration ([LogInterceptorDefaultLogLevel])
+- Exclusion capabilities via [LogInterceptorExclude]
+- Either/Result-based exception serialization
+- Integrated with ASP.NET Core Dependency Injection and Castle.DynamicProxy
+- Supports Newtonsoft.Json-based deep serialization
+- Compatible with .NET 9.0
+]]></PackageReleaseNotes>
+    <PackageTags>logging;interception;aspnetcore;dynamic-proxy;castle;functional-programming;eithers;exception-handling;QuVian;json;net9</PackageTags>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+    <RepositoryUrl>https://dev.azure.com/QuVian/SharedLibrary/_git/SharedLibrary.Basics.LogInterceptors</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://quvian.com/docs/sharedlibrary</PackageProjectUrl>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Castle.Core" Version="[5.2.1,)" />
+    <PackageReference Include="Newtonsoft.Json" Version="[13.0.3,)" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="QuVian.SharedLibrary.Basics.SuccessOrFailures" Version="[1.0.3,)" />
+  </ItemGroup>
+</Project>

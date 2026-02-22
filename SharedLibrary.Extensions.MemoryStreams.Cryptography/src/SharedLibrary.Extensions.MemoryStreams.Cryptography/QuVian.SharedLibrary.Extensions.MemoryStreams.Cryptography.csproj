@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.0</Version>
+    <PackageId>QuVian.SharedLibrary.Extensions.MemoryStreams.Cryptography</PackageId>
+    <Authors>QuVian SharedLibrary Team</Authors>
+    <Company>QuVian Aps</Company>
+    <Copyright>© 2025 QuVian. All rights reserved.</Copyright>
+
+    <Description>Provides AES encryption and decryption for MemoryStream objects using PBKDF2 key derivation.</Description>
+    <PackageReleaseNotes>Added AES encryption and decryption utilities with PBKDF2 key derivation for secure data handling.</PackageReleaseNotes>
+    <PackageTags>aes,encryption,decryption,memory-stream,cryptography,pbkdf2</PackageTags>
+
+
+    <RepositoryUrl>https://dev.azure.com/QuVian/SharedLibrary/_git/SharedLibrary.Extensions.MemoryStreams.Cryptography</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+
+
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://quvian.com/docs/sharedlibrary</PackageProjectUrl>
+
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+  </PropertyGroup>
+    <ItemGroup>
+        <FrameworkReference Include="Microsoft.AspNetCore.App"/>
+    </ItemGroup>
+
+</Project>
+

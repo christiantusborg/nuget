@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.8</Version>
+    <PackageId>QuVian.SharedLibrary.MultiTenancy.Domain</PackageId>
+    <Authors>QuVian SharedLibrary Team</Authors>
+    <Company>QuVian Aps</Company>
+    <Copyright>© 2025 QuVian. All rights reserved.</Copyright>
+    <Description>
+      Provides foundational domain models and repository interfaces for multi-tenancy support in the QuVian.SharedLibrary.
+      Includes ApplicationSession and OrganizationSession entities, and their corresponding repository contracts.
+    </Description>
+    <PackageReleaseNotes>
+      - Introduced core multi-tenancy support models.
+      - Added ApplicationSession and OrganizationSession domain entities.
+      - Defined repository interfaces: IApplicationSessionRepository and IOrganizationSessionSessionRepository.
+    </PackageReleaseNotes>
+    <PackageTags>
+      multi-tenancy;domain;repository;quvian;session;application-session;organization-session;clean-architecture;ddd
+    </PackageTags>
+    <RepositoryUrl>https://dev.azure.com/QuVian/SharedLibrary/_git/SharedLibrary.MultiTenancy.Doamin</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://quvian.com/docs/sharedlibrary</PackageProjectUrl>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="QuVian.SharedLibrary.Repositories.Interfaces" Version="[1.0.4,)" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="[9.0.5,)" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="[9.0.5,)" />
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="[9.0.4,)" />
+  </ItemGroup>
+</Project>

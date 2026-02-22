@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.3</Version>
+    <PackageId>QuVian.SharedLibrary.Dispatchers.Pipelines.OutboxingCommandResults</PackageId>
+    <Authors>QuVian SharedLibrary Team</Authors>
+    <Company>QuVian Aps</Company>
+    <Copyright>Â© 2025 QuVian. All rights reserved.</Copyright>
+    <Description>Provides a secure outboxing pipeline for message queue operations within custom MediatR implementations. Includes encrypted result storage, flexible property filtering, outboxing attributes, and repository interfaces for robust and tamper-resistant message handling.</Description>
+    <PackageReleaseNotes>
+      - Added OutboxingCommandResult entity for storing encrypted message queue results.
+      - Implemented OutboxingCommandResultPipelineBehaviour to automatically outbox successful command results.
+      - Introduced support for property exclusion via MessageQueuePropertyExcludeAttribute.
+      - Added OutboxAttribute and OutboxingCommandResultExcludeAttribute for flexible control.
+      - Created IOutboxingCommandResultsRepository interface for persistence.
+      - Provided ServiceCollectionExtensions to easily integrate the pipeline behavior.
+      - Full integration with custom mediator (dispatcher) pattern.
+    </PackageReleaseNotes>
+    <PackageTags>
+      outboxing;mediator;mediator-pattern;pipelines;CQRS;messaging;secure-messaging;command-pipeline;repository;json-serialization;encryption;dependency-injection;dotnet
+    </PackageTags>
+    <RepositoryUrl>https://dev.azure.com/QuVian/SharedLibrary/_git/SharedLibrary.Dispatchers.Pipelines.OutboxingCommandResults</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://quvian.com/docs/sharedlibrary</PackageProjectUrl>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="QuVian.SharedLibrary.Extensions.Strings.Cryptography" Version="[1.0.1,)" />
+    <PackageReference Include="QuVian.SharedLibrary.MultiTenancy.Domain" Version="[1.0.6,)" />
+    <PackageReference Include="QuVian.SharedLibrary.Repositories.Interfaces" Version="[1.0.4,)" />
+    <PackageReference Include="QuVian.SharedLibrary.Repositories.Specifications" Version="[1.0.7,)" />
+    <PackageReference Include="QuVian.SharedLibrary.MessageQueues.Interfaces" Version="[1.0.0,)" />
+    <PackageReference Include="QuVian.SharedLibrary.Basics.Dispatchers" Version="[1.0.8,)" />
+  </ItemGroup>
+</Project>

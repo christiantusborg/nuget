@@ -1,0 +1,42 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <Version>1.0.0</Version>
+    <PackageId>QuVian.SharedLibrary.Extensions.Strings.ComputeHashs</PackageId>
+    <Authors>QuVian SharedLibrary Team</Authors>
+    <Company>QuVian Aps</Company>
+    <Copyright>© 2025 QuVian. All rights reserved.</Copyright>
+
+    <Description><![CDATA[
+Provides a simple string extension to compute SHA256 hashes in UTF-8.
+Designed for use within QuVian's shared libraries to ensure secure and consistent hashing.
+]]></Description>
+
+    <PackageReleaseNotes><![CDATA[
+- Initial release of SHA256 string hashing extension
+- Uses System.Security.Cryptography with UTF-8 encoding
+- Designed for safe use with multi-tenant string hashing scenarios
+]]></PackageReleaseNotes>
+
+    <PackageTags>quvian;string;hashing;sha256;extensions;security;multitenant</PackageTags>
+
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+    <RepositoryUrl>https://dev.azure.com/QuVian/SharedLibrary/_git/SharedLibrary.Extensions.Strings.ComputeHashs</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://quvian.com/docs/sharedlibrary</PackageProjectUrl>
+
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+  </PropertyGroup>
+
+</Project>

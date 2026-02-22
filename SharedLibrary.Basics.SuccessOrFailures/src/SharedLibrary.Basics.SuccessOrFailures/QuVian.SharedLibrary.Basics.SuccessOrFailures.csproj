@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.1.0</Version>
+    <PackageId>QuVian.SharedLibrary.Basics.SuccessOrFailures</PackageId>
+    <Authors>QuVian SharedLibrary Team</Authors>
+    <Company>QuVian Aps</Company>
+    <Copyright>© 2025 QuVian. All rights reserved.</Copyright>
+    <Description><![CDATA[
+Provides structured success/failure result handling, exception modeling, and HTTP-friendly result mapping.
+Designed for use in QuVian shared libraries to ensure clean API responses and consistent error formatting.
+]]></Description>
+    <PackageReleaseNotes><![CDATA[
+- Initial release of SuccessOrFailure pattern
+- Includes support for exception-to-IResult mapping
+- Integration with ASP.NET Core minimal APIs
+- Extensible support for DI and result mappers
+]]></PackageReleaseNotes>
+    <PackageTags>quvian;success;failure;exceptions;minimalapi;result;extensions;aspnetcore</PackageTags>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+    <RepositoryUrl>https://dev.azure.com/QuVian/SharedLibrary/_git/SharedLibrary.Basics.SuccessOrFailures</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://quvian.com/docs/sharedlibrary</PackageProjectUrl>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="QuVian.SharedLibrary.Extensions.TypeExtensions" Version="[1.0.0,)" />
+    <PackageReference Include="QuVian.SharedLibrary.Interfaces.Mappers" Version="[1.0.1,)" />
+  </ItemGroup>
+</Project>
